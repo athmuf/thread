@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
-      NEXT_PUBLIC_CUITIN_API: https://forum-api.dicoding.dev/v1
+      NEXT_PUBLIC_API_BASE_URL: https://forum-api.dicoding.dev/v1
 
     steps:
       - uses: actions/checkout@v2
